@@ -5,3 +5,5 @@ Welcome to the tutorial-template wiki!
 ## 22
 
 ### 333
+
+[[my internal link|internal-ref]] 
